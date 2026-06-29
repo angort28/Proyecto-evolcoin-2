@@ -1,0 +1,160 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff 0%,
+        #849ecf 100%
+    );
+}
+
+/* ===========================
+   CONTENEDOR PRINCIPAL
+=========================== */
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    box-sizing: border-box;
+}
+
+/* ===========================
+   COLUMNA IZQUIERDA
+=========================== */
+
+.login-left {
+    width: 45%;
+}
+
+.login-left h1 {
+    font-size: 60px;
+    line-height: 1.1;
+    margin-top: 30px;
+    margin-bottom: 25px;
+    color: #111827;
+}
+
+.login-left p {
+    font-size: 22px;
+    color: #64748B;
+    line-height: 35px;
+    max-width: 500px;
+}
+
+/* ===========================
+   LOGO
+=========================== */
+
+.logo-evolcoin {
+    width: 300px;
+    display: block;
+    margin-bottom: 35px;
+    margin-top:30px;
+
+}
+
+/* ===========================
+   TARJETA LOGIN
+=========================== */
+
+.login-right {
+    width: 420px;
+    background: white;
+    padding:55px 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 45px rgba(0,0,0,.08);
+    margin-top:40px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.login-right h2 {
+    color: #162447;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.login-right input {
+    padding: 15px;
+    margin-bottom: 18px;
+    border: 1px solid #D1D5DB;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+.login-right button {
+    background: #162447;
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.login-right button:hover {
+    background: #1F4068;
+    transform: translateY(-2px);
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.login-footer {
+    margin-top: 60px;
+    text-align: center;
+    color: #94A3B8;
+    font-size: 14px;
+    line-height: 25px;
+}
+
+/* ===========================
+   ZORRITO
+=========================== */
+
+.fox-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.fox-image {
+    width: 430px;
+    max-width: 100%;
+    height: auto;
+    margin-top:20px;
+
+    animation: floatFox 5s ease-in-out infinite;
+
+    filter: drop-shadow(0 20px 35px rgba(22,36,71,.18));
+}
+
+/* ===========================
+   ANIMACIÓN
+=========================== */
+
+@keyframes floatFox {
+
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+
+}

@@ -251,3 +251,64 @@ body{
     font-weight:bold;
 
 }
+
+.btn-eliminar{
+    background:#dc3545;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.btn-eliminar:hover{
+    background:#b02a37;
+    transform:scale(1.05);
+}
+
+/* Contenedor de la tabla */
+.tabla-container {
+    max-height: 420px;
+    overflow-y: auto;
+    margin-top: 20px;
+    border-radius: 12px;
+}
+
+/* Mantener el encabezado fijo */
+.tabla-reportes thead th {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+/* Barra de desplazamiento */
+.tabla-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.tabla-container::-webkit-scrollbar-track {
+    background: #ececec;
+    border-radius: 10px;
+}
+
+.tabla-container::-webkit-scrollbar-thumb {
+    background: #1d2b53;
+    border-radius: 10px;
+}
+
+.tabla-container::-webkit-scrollbar-thumb:hover {
+    background: #30467e;
+}
+
+.estadisticas-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}

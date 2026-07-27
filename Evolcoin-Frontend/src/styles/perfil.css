@@ -1,0 +1,84 @@
+.perfil{
+    display:flex;
+    justify-content:center;
+    padding:40px;
+}
+
+.perfil-card{
+    width:520px;
+    background:white;
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.perfil-foto{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    display:block;
+    margin:auto;
+    object-fit:cover;
+    border:5px solid #1d2b5b;
+}
+
+.perfil-card h2{
+    text-align:center;
+    margin-top:15px;
+    color:#1d2b5b;
+}
+
+.rol{
+    text-align:center;
+    color:#777;
+    margin-bottom:30px;
+}
+
+.perfil-form{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.perfil-form label{
+    font-weight:600;
+    color:#1d2b5b;
+}
+
+.perfil-form input{
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ddd;
+    font-size:15px;
+}
+
+.btn-guardar{
+    margin-top:15px;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#1d2b5b;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+}
+
+.btn-guardar:hover{
+    background:#2d3d78;
+}
+
+.btn-salir{
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#ef4444;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+}
+
+.btn-salir:hover{
+    background:#dc2626;
+}

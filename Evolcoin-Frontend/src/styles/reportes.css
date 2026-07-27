@@ -1,0 +1,51 @@
+.cards {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 40px;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    width: 240px;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.08);
+    text-align: center;
+}
+
+.card h3{
+    color:#666;
+    margin-bottom:15px;
+}
+
+.card h2{
+    color:#16254c;
+    font-size:40px;
+}
+
+.tabla-reportes{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+.tabla-reportes th{
+    background:#16254c;
+    color:white;
+    padding:15px;
+}
+
+.tabla-reportes td{
+    padding:15px;
+    border-bottom:1px solid #eee;
+    text-align:center;
+}
+
+.tabla-reportes tr:nth-child(even){
+    background:#f7f9fc;
+}
+
+.tabla-reportes tr:hover{
+    background:#eef3ff;
+}

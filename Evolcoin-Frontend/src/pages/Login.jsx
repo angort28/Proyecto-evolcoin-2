@@ -1,10 +1,14 @@
+import { useNavigate } from "react-router-dom";
+
 import Logo from "../components/Logo";
 import "../styles/login.css";
 import Fox from "../components/Fox";
 import "../styles/dashboard.css";
 
-
 function Login() {
+
+  const navigate = useNavigate();
+
   return (
     <div className="login-container">
 
@@ -18,9 +22,9 @@ function Login() {
           Organiza tus ingresos, controla tus gastos y toma mejores decisiones financieras desde una sola plataforma.
         </p>
 
-    <div className="fox-container">
-    <Fox />
-</div>
+        <div className="fox-container">
+          <Fox />
+        </div>
 
       </div>
 
@@ -38,11 +42,13 @@ function Login() {
           placeholder="Contraseña"
         />
 
-        <button>Ingresar</button>
+        <button onClick={() => navigate("/dashboard")}>
+          Ingresar
+        </button>
 
         <footer className="login-footer">
           <p>© 2026 Evolcoin</p>
-          <p>Diseñado y desarrollado con amor por <strong> Angie Ortiz </strong></p>
+          <p>Diseñado y desarrollado con amor por <strong>Angie Ortiz</strong></p>
         </footer>
 
       </div>

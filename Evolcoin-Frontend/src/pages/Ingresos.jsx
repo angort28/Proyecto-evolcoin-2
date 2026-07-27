@@ -11,27 +11,48 @@ function Ingresos() {
 
     const ingreso = {
       concepto,
-      valor,
+      valor: Number(valor),
       fecha
     };
 
-    const respuesta = await fetch("http://localhost:8080/ingresos", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json"
-      },
-      body: JSON.stringify(ingreso)
-    });
+    console.log("Enviando:", ingreso);
 
-    if (respuesta.ok) {
+    try {
+
+      const respuesta = await fetch("http://localhost:8080/ingresos", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(ingreso)
+      });
+
+      console.log("Código:", respuesta.status);
+
+      if (!respuesta.ok) {
+        const error = await respuesta.text();
+        console.log("Error del servidor:", error);
+        alert("❌ Error del servidor");
+        return;
+      }
+
+      const datos = await respuesta.json();
+
+      console.log("Respuesta:", datos);
+
       alert("✅ Ingreso guardado correctamente");
 
       setConcepto("");
       setValor("");
       setFecha("");
-    } else {
-      alert("❌ Error al guardar");
+
+    } catch (error) {
+
+      console.error("Error completo:", error);
+      alert("❌ " + error.message);
+
     }
+
   };
 
   return (

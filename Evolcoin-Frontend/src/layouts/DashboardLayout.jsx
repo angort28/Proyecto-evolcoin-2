@@ -1,4 +1,4 @@
-import { Outlet } from "react-router-dom";
+import { Outlet, NavLink } from "react-router-dom";
 
 import logo from "../assets/logo-white.png";
 import Header from "../components/Header";
@@ -17,25 +17,50 @@ function DashboardLayout() {
 
         <nav className="sidebar-menu">
 
-          <a href="/dashboard" className="menu-link active">
+          <NavLink
+            to="/dashboard"
+            className={({ isActive }) =>
+              isActive ? "menu-link active" : "menu-link"
+            }
+          >
             🏠 Dashboard
-          </a>
+          </NavLink>
 
-          <a href="/ingresos" className="menu-link">
+          <NavLink
+            to="/ingresos"
+            className={({ isActive }) =>
+              isActive ? "menu-link active" : "menu-link"
+            }
+          >
             💰 Ingresos
-          </a>
+          </NavLink>
 
-          <a href="#">
+          <NavLink
+            to="/gastos"
+            className={({ isActive }) =>
+              isActive ? "menu-link active" : "menu-link"
+            }
+          >
             💸 Gastos
-          </a>
+          </NavLink>
 
-          <a href="#">
+          <NavLink
+            to="/reportes"
+            className={({ isActive }) =>
+              isActive ? "menu-link active" : "menu-link"
+            }
+          >
             📊 Reportes
-          </a>
+          </NavLink>
 
-          <a href="#">
+          <NavLink
+            to="/perfil"
+            className={({ isActive }) =>
+              isActive ? "menu-link active" : "menu-link"
+            }
+          >
             👤 Perfil
-          </a>
+          </NavLink>
 
         </nav>
 
